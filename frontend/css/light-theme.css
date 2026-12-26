@@ -1,0 +1,24 @@
+.light-theme {
+  background-color: #d9e3e0;
+  color: #0f2a2e;
+}
+
+.light-theme .sidebar,
+.light-theme .question-form {
+  background-color: #c8d6d2;
+}
+
+.light-theme .new-chat-button:hover,
+.light-theme .theme-switch:hover {
+  background-color: #b7c9c4;
+}
+
+.light-theme .question-form:focus-within {
+  outline-color: #0f5a63;
+}
+
+.light-theme .chat-list-empty,
+.light-theme .start-text,
+.light-theme .question-input::placeholder {
+  color: #3a5452;
+}
