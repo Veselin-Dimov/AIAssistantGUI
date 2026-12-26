@@ -90,6 +90,37 @@ button {
   color: #9db4b3;
 }
 
+.color-options {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+}
+
+.color-button {
+  width: 28px;
+  height: 28px;
+  border: 2px solid #8a8a8a;
+  border-radius: 50%;
+}
+
+.selected-color {
+  outline: 2px solid;
+  outline-offset: 3px;
+}
+
+.teal-button {
+  background: #17535c;
+}
+
+.black-white-button {
+  background: linear-gradient(90deg, #000000 50%, #ffffff 50%);
+}
+
+.purple-blue-button {
+  background: linear-gradient(135deg, #8a5cf6, #3b82f6);
+}
+
 .chat-area {
   display: flex;
   flex-direction: column;
