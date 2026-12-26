@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+</head>
+
+<body class="new-chat">
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h1 class="brand">AI Assistant</h1>
+            <button type="button" class="icon-button phone-only" id="closeSidebarButton" aria-label="Close chat list">×</button>
+        </div>
+
+        <button type="button" class="new-chat-button" id="newChatButton">
+            <span class="new-chat-icon" aria-hidden="true">+</span>
+            New chat
+        </button>
+
+        <nav class="chat-navigation" aria-labelledby="chatListTitle">
+            <h2 class="chat-list-title" id="chatListTitle">Chats</h2>
+            <p class="chat-list-empty" id="chatListEmpty">Your chats will appear here.</p>
+            <ul class="chat-list" id="chatList"></ul>
+        </nav>
+
+        <button type="button" class="theme-switch" id="themeSwitch">Light theme</button>
+    </aside>
+
+    <div class="chat-area">
+        <header class="chat-header">
+            <button type="button" class="icon-button phone-only" id="openSidebarButton" aria-label="Open chat list">☰</button>
+            <p class="chat-title" id="chatTitle"></p>
+        </header>
+
+        <main class="chat-content" id="chatContent">
+            <div class="start-panel">
+                <h2 class="start-title">What would you like to know?</h2>
+                <p class="start-text">Ask a question or add a file.</p>
+            </div>
+
+            <div class="message-list" id="messageList"></div>
+        </main>
+
+        <form class="question-form" id="questionForm">
+            <textarea class="question-input" id="questionInput" rows="1" placeholder="Write a message" aria-label="Your message"></textarea>
+
+            <div class="form-actions">
+                <button type="submit" class="send-button" id="sendButton" aria-label="Send">↑</button>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
