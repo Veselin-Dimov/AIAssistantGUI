@@ -48,10 +48,11 @@ body {
   color: #1f1a3d;
 }
 
-.rename-input {
+.dialog-input {
   border-color: #5a4fb8;
 }
 
-.dialog-button:hover {
+.dialog-button:hover,
+.account-button:hover {
   background-color: #c3bfe6;
 }
