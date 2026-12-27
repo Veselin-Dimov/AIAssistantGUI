@@ -20,18 +20,24 @@ function switchFileMenu() {
     }
 }
 
-function closeWithOutsideClick(event) {
+function closeFileMenuAndFocusButton() {
+    closeFileMenu();
+    addFileButton.focus();
+}
+
+function closeFileMenuWithOutsideClick(event) {
     if (!filePicker.contains(event.target)) {
         closeFileMenu();
     }
 }
 
-function closeWithEscape(event) {
-    if (event.key === "Escape") {
-        closeFileMenu();
+function closeFileMenuWithEscape(event) {
+    if (event.key === "Escape" && !fileMenu.hidden) {
+        closeFileMenuAndFocusButton();
     }
 }
 
 addFileButton.addEventListener("click", switchFileMenu);
-document.addEventListener("click", closeWithOutsideClick);
-document.addEventListener("keydown", closeWithEscape);
+fileMenu.addEventListener("click", closeFileMenuAndFocusButton);
+document.addEventListener("click", closeFileMenuWithOutsideClick);
+document.addEventListener("keydown", closeFileMenuWithEscape);
