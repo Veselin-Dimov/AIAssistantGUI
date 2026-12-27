@@ -4,12 +4,15 @@
   padding: 0;
 }
 
+html {
+  color-scheme: dark;
+  scrollbar-color: #8583d6 transparent;
+}
+
 body {
   display: flex;
   height: 100vh;
   padding: 12px;
-  color-scheme: dark;
-  scrollbar-color: #8583d6 transparent;
   background: linear-gradient(135deg, #4b1d7d 20%, #0c3d7e 90%);
   color: #efedfa;
   font-family: "Segoe UI", system-ui, sans-serif;
@@ -24,6 +27,10 @@ button {
   font-family: inherit;
   font-size: inherit;
   cursor: pointer;
+}
+
+a {
+  color: inherit;
 }
 
 :focus-visible {
@@ -77,6 +84,7 @@ button {
 
 .brand {
   font-size: 22px;
+  font-weight: bold;
 }
 
 .new-chat-button {
@@ -181,6 +189,7 @@ button {
   flex-shrink: 0;
   padding: 8px 16px;
   border-radius: 28px;
+  text-decoration: none;
   white-space: nowrap;
 }
 
@@ -279,7 +288,6 @@ button {
   padding: 8px 16px;
   border-radius: 12px;
   background-color: #38336f;
-  color: inherit;
 }
 
 .message-document:hover {
@@ -430,12 +438,6 @@ button {
   background-color: rgba(10, 6, 24, 0.6);
 }
 
-.dialog-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
 .dialog-title {
   font-size: 22px;
 }
@@ -445,58 +447,25 @@ button {
   overflow-wrap: anywhere;
 }
 
-.dialog-label {
-  display: block;
-  margin-top: 16px;
-}
-
-.dialog-input {
+.form-input {
   width: 100%;
   margin-top: 4px;
-  padding: 8px 12px;
-  border: 2px solid #8583d6;
+  padding: 10px 16px;
+  border: 2px solid #b9b4ea;
   border-radius: 12px;
-  background: none;
-  color: inherit;
+  color-scheme: light;
+  background-color: #f3f1fc;
+  color: #1f1a3d;
   font-family: inherit;
   font-size: inherit;
 }
 
-.dialog-input:focus-visible {
+.form-input:focus-visible {
   outline-offset: 0;
 }
 
-.dialog-title + .dialog-input {
+.dialog-title + .form-input {
   margin-top: 16px;
-}
-
-.dialog-hint {
-  margin-top: 4px;
-  color: #cbc8ea;
-  font-size: 14px;
-}
-
-.account-error {
-  margin-top: 16px;
-  color: #ffb3c1;
-}
-
-.account-submit-button {
-  width: 100%;
-  margin-top: 24px;
-  padding: 12px;
-  border-radius: 28px;
-  font-weight: bold;
-}
-
-.dialog-switch {
-  margin-top: 16px;
-  text-align: center;
-}
-
-.switch-button {
-  font-weight: bold;
-  text-decoration: underline;
 }
 
 .dialog-actions {
