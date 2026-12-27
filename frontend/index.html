@@ -33,6 +33,9 @@
         <header class="chat-header">
             <button type="button" class="icon-button phone-only" id="openSidebarButton" aria-label="Open chat list">☰</button>
             <p class="chat-title" id="chatTitle"></p>
+            <button type="button" class="account-button" id="openLoginButton">Log in</button>
+            <button type="button" class="account-button main-button" id="openRegisterButton">Register</button>
+            <button type="button" class="account-button" id="logoutButton" hidden>Log out</button>
         </header>
 
         <main class="chat-content" id="chatContent">
@@ -53,13 +56,49 @@
         </form>
     </div>
 
+    <dialog class="dialog" id="loginDialog" aria-labelledby="loginTitle">
+        <form id="loginForm">
+            <div class="dialog-header">
+                <h2 class="dialog-title" id="loginTitle">Log in</h2>
+                <button type="button" class="icon-button" id="closeLoginButton" aria-label="Close">×</button>
+            </div>
+            <label class="dialog-label" for="loginEmail">Email</label>
+            <input type="email" class="dialog-input" id="loginEmail" name="email" autocomplete="email" required autofocus>
+            <label class="dialog-label" for="loginPassword">Password</label>
+            <input type="password" class="dialog-input" id="loginPassword" name="password" autocomplete="current-password" required>
+            <button type="button" class="account-submit-button main-button" id="loginButton">Log in</button>
+            <p class="dialog-switch">
+                No account yet?
+                <button type="button" class="switch-button" id="switchToRegisterButton">Register</button>
+            </p>
+        </form>
+    </dialog>
+
+    <dialog class="dialog" id="registerDialog" aria-labelledby="registerTitle">
+        <form id="registerForm">
+            <div class="dialog-header">
+                <h2 class="dialog-title" id="registerTitle">Register</h2>
+                <button type="button" class="icon-button" id="closeRegisterButton" aria-label="Close">×</button>
+            </div>
+            <label class="dialog-label" for="registerEmail">Email</label>
+            <input type="email" class="dialog-input" id="registerEmail" name="email" autocomplete="email" required autofocus>
+            <label class="dialog-label" for="registerPassword">Password</label>
+            <input type="password" class="dialog-input" id="registerPassword" name="password" autocomplete="new-password" required>
+            <button type="button" class="account-submit-button main-button" id="registerButton">Register</button>
+            <p class="dialog-switch">
+                Already have an account?
+                <button type="button" class="switch-button" id="switchToLoginButton">Log in</button>
+            </p>
+        </form>
+    </dialog>
+
     <dialog class="dialog" id="renameDialog" aria-labelledby="renameTitle">
         <form method="dialog" id="renameForm">
             <h2 class="dialog-title" id="renameTitle">Rename chat</h2>
-            <input type="text" class="rename-input" id="renameInput" maxlength="60" aria-label="Chat name">
+            <input type="text" class="dialog-input" id="renameInput" maxlength="60" aria-label="Chat name">
             <div class="dialog-actions">
                 <button type="button" class="dialog-button" id="cancelRenameButton">Cancel</button>
-                <button type="submit" class="dialog-button main-dialog-button">Save</button>
+                <button type="submit" class="dialog-button main-button">Save</button>
             </div>
         </form>
     </dialog>
@@ -70,17 +109,27 @@
             <p class="dialog-text" id="deletedChatTitle"></p>
             <div class="dialog-actions">
                 <button type="button" class="dialog-button" id="cancelDeleteButton">Cancel</button>
-                <button type="submit" class="dialog-button main-dialog-button">Delete</button>
+                <button type="submit" class="dialog-button main-button">Delete</button>
             </div>
         </form>
     </dialog>
 
-    <script src="js/chatStorage.js"></script>
-    <script src="js/messages.js"></script>
-    <script src="js/assistant.js"></script>
-    <script src="js/chats.js"></script>
-    <script src="js/chatDialogs.js"></script>
-    <script src="js/questionForm.js"></script>
+    <template id="chatTemplate">
+        <li class="chat-item">
+            <button type="button" class="chat-button"></button>
+            <button type="button" class="icon-button chat-action" aria-label="Rename chat">✎</button>
+            <button type="button" class="icon-button chat-action" aria-label="Delete chat">×</button>
+        </li>
+    </template>
+
+    <template id="messageTemplate">
+        <div class="message">
+            <p class="message-text"></p>
+            <time class="message-time"></time>
+        </div>
+    </template>
+
+    <script src="js/accountDialogs.js"></script>
 </body>
 
 </html>
