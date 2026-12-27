@@ -397,3 +397,80 @@ button {
   background: linear-gradient(135deg, #b79cff, #6fb1ff);
   color: #17103a;
 }
+
+.file-picker {
+  position: relative;
+}
+
+.add-file-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #38336f;
+  font-size: 28px;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+
+.add-file-button:hover {
+  background-color: #443f80;
+}
+
+.add-file-button[aria-expanded="true"] {
+  transform: rotate(45deg);
+}
+
+.file-menu {
+  position: absolute;
+  bottom: 56px;
+  left: 0;
+  width: 280px;
+  padding: 8px;
+  border-radius: 20px;
+  background-color: #38336f;
+  box-shadow: 0 8px 24px rgba(10, 6, 24, 0.4);
+}
+
+.file-menu-button {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.file-menu-button:hover {
+  background-color: #4d4891;
+}
+
+.file-limit {
+  display: block;
+  color: #cbc8ea;
+  font-size: 14px;
+}
+
+.attached-file {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 8px 12px 0;
+  padding: 4px 4px 4px 16px;
+  border-radius: 16px;
+  background-color: #38336f;
+}
+
+.attached-file[hidden] {
+  display: none;
+}
+
+.attached-file-name {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.file-error {
+  margin-bottom: 12px;
+  color: #ffb3c1;
+}
