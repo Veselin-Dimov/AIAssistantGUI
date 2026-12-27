@@ -18,9 +18,13 @@ function sendMessage(event) {
         return;
     }
 
-    document.body.classList.remove("new-chat");
-    showMessage(createMessage("request", questionText));
-    showMessage(getAnswer());
+    if (currentChatId === null) {
+        createChat(questionText);
+    }
+
+    addMessage(createMessage(currentChatId, "request", questionText));
+    addMessage(getAnswer(currentChatId));
+    showCurrentChat();
 
     questionInput.value = "";
     updateForm();

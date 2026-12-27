@@ -1,8 +1,9 @@
 const chatContent = document.getElementById("chatContent");
 const messageList = document.getElementById("messageList");
 
-function createMessage(messageType, content) {
+function createMessage(chatId, messageType, content) {
     return {
+        chat_id: chatId,
         message_type: messageType,
         content_type: "text",
         content: content,
@@ -62,4 +63,9 @@ function showMessage(message) {
     messageElement.append(createTimeElement(message));
     messageList.append(messageElement);
     scrollToLastMessage();
+}
+
+function showMessages(messages) {
+    messageList.replaceChildren();
+    messages.forEach((message) => showMessage(message));
 }
