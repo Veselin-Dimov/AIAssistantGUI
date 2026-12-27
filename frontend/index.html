@@ -48,9 +48,30 @@
         </main>
 
         <form class="question-form" id="questionForm">
+            <div class="attached-file" id="attachedFile" hidden>
+                <span class="attached-file-name" id="attachedFileName"></span>
+                <button type="button" class="icon-button" id="removeFileButton" aria-label="Remove file">×</button>
+            </div>
+            <p class="file-error" id="fileError" role="alert" hidden></p>
+
             <textarea class="question-input" id="questionInput" rows="1" placeholder="Write a message" aria-label="Your message"></textarea>
 
             <div class="form-actions">
+                <div class="file-picker" id="filePicker">
+                    <button type="button" class="add-file-button" id="addFileButton" aria-label="Add a file" aria-expanded="false" aria-controls="fileMenu">+</button>
+
+                    <div class="file-menu" id="fileMenu" hidden>
+                        <button type="button" class="file-menu-button" id="addMediaButton">
+                            Photo or video
+                            <span class="file-limit">Video up to 1 minute</span>
+                        </button>
+                        <button type="button" class="file-menu-button" id="addDocumentButton">
+                            File
+                            <span class="file-limit">PDF, or audio up to 2 minutes</span>
+                        </button>
+                    </div>
+                </div>
+
                 <button type="submit" class="send-button" id="sendButton" aria-label="Send" disabled>↑</button>
             </div>
         </form>
@@ -130,6 +151,7 @@
     </template>
 
     <script src="js/accountDialogs.js"></script>
+    <script src="js/fileMenu.js"></script>
 </body>
 
 </html>
