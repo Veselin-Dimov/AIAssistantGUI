@@ -3,8 +3,8 @@
     height: 100dvh;
   }
 
-  .phone-only {
-    display: block;
+  .small-screen-only {
+    display: flex;
   }
 
   .icon-button {
@@ -35,22 +35,12 @@
     pointer-events: none;
   }
 
-  .chat-action {
-    opacity: 1;
-  }
-
   .chat-header {
     padding: 0;
   }
 
   .account-button {
-    flex-shrink: 0;
     padding: 8px 12px;
-    white-space: nowrap;
-  }
-
-  .file-menu {
-    max-width: 75vw;
   }
 
   .start-panel,
@@ -60,6 +50,8 @@
   }
 
   .start-panel {
+    flex-direction: column-reverse;
+    align-items: flex-start;
     padding: 0 12px;
   }
 
@@ -73,6 +65,10 @@
 
   .new-chat .question-form {
     margin-bottom: 0;
+  }
+
+  .file-menu {
+    max-width: 100%;
   }
 }
 
@@ -95,7 +91,6 @@
   }
 
   .new-chat .chat-content {
-    flex: 0 1 auto;
     margin-bottom: auto;
   }
 
@@ -104,30 +99,36 @@
   }
 
   .question-form {
-    padding: 10px 10px 8px 16px;
+    padding: 8px;
   }
 
   .question-input {
-    max-height: 56px;
+    max-height: 60px;
   }
 
   .form-actions {
-    margin-top: 6px;
-  }
-
-  .attached-file,
-  .file-error {
-    margin-bottom: 6px;
+    margin-top: 4px;
   }
 
   .attached-file {
-    padding: 0 0 0 16px;
+    padding: 0 0 0 12px;
+  }
+
+  .attached-file,
+  .file-error,
+  .send-error {
+    margin-bottom: 4px;
   }
 }
 
 @media (hover: none) {
   .chat-action {
-    opacity: 1;
+    display: flex;
+  }
+
+  .icon-button:hover,
+  .account-button:hover {
+    background-color: transparent;
   }
 }
 
