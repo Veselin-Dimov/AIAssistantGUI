@@ -54,6 +54,7 @@
                 <button type="button" class="icon-button" id="removeFileButton" aria-label="Remove file">×</button>
             </div>
             <p class="file-error" id="fileError" role="alert" hidden></p>
+            <p class="send-error" id="sendError" role="alert" hidden>The message was not sent. Check your internet connection and try again.</p>
 
             <textarea class="question-input" id="questionInput" rows="1" placeholder="Write a message" aria-label="Your message"></textarea>
 
@@ -88,6 +89,7 @@
             <input type="email" class="dialog-input" id="loginEmail" name="email" autocomplete="email" required autofocus>
             <label class="dialog-label" for="loginPassword">Password</label>
             <input type="password" class="dialog-input" id="loginPassword" name="password" autocomplete="current-password" required>
+            <p class="account-error" id="loginError" role="alert" hidden></p>
             <button type="button" class="account-submit-button main-button" id="loginButton">Log in</button>
             <p class="dialog-switch">
                 No account yet?
@@ -105,7 +107,9 @@
             <label class="dialog-label" for="registerEmail">Email</label>
             <input type="email" class="dialog-input" id="registerEmail" name="email" autocomplete="email" required autofocus>
             <label class="dialog-label" for="registerPassword">Password</label>
-            <input type="password" class="dialog-input" id="registerPassword" name="password" autocomplete="new-password" required>
+            <input type="password" class="dialog-input" id="registerPassword" name="password" autocomplete="new-password" minlength="8" aria-describedby="passwordHint" required>
+            <p class="dialog-hint" id="passwordHint">At least 8 characters</p>
+            <p class="account-error" id="registerError" role="alert" hidden></p>
             <button type="button" class="account-submit-button main-button" id="registerButton">Register</button>
             <p class="dialog-switch">
                 Already have an account?
@@ -149,6 +153,10 @@
             <p class="message-text"></p>
             <time class="message-time"></time>
         </div>
+    </template>
+
+    <template id="documentTemplate">
+        <a class="message-document">Open PDF file</a>
     </template>
 
     <script src="js/accountDialogs.js"></script>
