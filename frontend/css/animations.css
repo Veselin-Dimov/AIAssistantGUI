@@ -1,18 +1,14 @@
-.new-chat .start-panel {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-}
-
-.new-chat .chat-content {
-  flex: 0 1 auto;
+.start-picture {
+  flex-shrink: 0;
+  overflow: hidden;
+  width: 126px;
+  height: 150px;
 }
 
 .start-animation {
-  flex-shrink: 0;
   width: 166px;
   height: 200px;
+  margin: -25px -20px;
 }
 
 .email-animation {
@@ -25,15 +21,8 @@
   display: block;
 }
 
-@media (max-width: 800px) {
-  .new-chat .start-panel {
-    flex-direction: column-reverse;
-    align-items: flex-start;
-  }
-}
-
 @media (max-height: 560px) {
-  .start-animation {
+  .start-picture {
     display: none;
   }
 
