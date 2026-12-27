@@ -99,7 +99,9 @@ button {
 .chat-header {
   display: flex;
   align-items: center;
+  gap: 8px;
   height: 64px;
+  padding: 0 12px 0 24px;
 }
 
 .chat-content {
@@ -107,7 +109,6 @@ button {
   overflow-y: auto;
 }
 
-.chat-title,
 .start-panel,
 .question-form {
   width: 90%;
@@ -146,6 +147,7 @@ button {
   font-family: inherit;
   font-size: 18px;
   resize: none;
+  field-sizing: content;
 }
 
 .question-input::placeholder {
@@ -206,8 +208,11 @@ button {
 
 .message {
   font-size: 18px;
-  white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+
+.message-text {
+  white-space: pre-wrap;
 }
 
 .request-message {
@@ -243,6 +248,7 @@ button {
 }
 
 .chat-title {
+  flex: 1;
   overflow: hidden;
   font-weight: bold;
   white-space: nowrap;
@@ -313,18 +319,34 @@ button {
   background-color: rgba(10, 6, 24, 0.6);
 }
 
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .dialog-title {
+  margin-bottom: 12px;
   font-size: 20px;
 }
 
+.dialog-header .dialog-title {
+  margin-bottom: 0;
+  font-size: 26px;
+}
+
+.dialog-label {
+  display: block;
+  margin-top: 16px;
+}
+
 .dialog-text {
-  margin-top: 8px;
   overflow-wrap: anywhere;
 }
 
-.rename-input {
+.dialog-input {
   width: 100%;
-  margin-top: 16px;
+  margin-top: 4px;
   padding: 10px 12px;
   border: 2px solid #8583d6;
   border-radius: 12px;
@@ -334,6 +356,24 @@ button {
   font-size: inherit;
 }
 
+.account-submit-button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 12px;
+  border-radius: 24px;
+  font-weight: bold;
+}
+
+.dialog-switch {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.switch-button {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
 .dialog-actions {
   display: flex;
   justify-content: flex-end;
@@ -341,17 +381,19 @@ button {
   margin-top: 20px;
 }
 
-.dialog-button {
+.dialog-button,
+.account-button {
   padding: 8px 16px;
   border-radius: 20px;
 }
 
-.dialog-button:hover {
+.dialog-button:hover,
+.account-button:hover {
   background-color: #443f80;
 }
 
-.main-dialog-button,
-.main-dialog-button:hover {
+.main-button,
+.main-button:hover {
   background: linear-gradient(135deg, #b79cff, #6fb1ff);
   color: #17103a;
 }
