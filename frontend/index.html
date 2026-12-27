@@ -7,6 +7,7 @@
     <title>Sheldon AI</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/small-screen.css">
+    <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/light-theme.css" media="(prefers-color-scheme: light)">
 </head>
 
@@ -41,8 +42,11 @@
 
         <main class="chat-content" id="chatContent">
             <div class="start-panel">
-                <h2 class="start-title">What would you like to know?</h2>
-                <p class="start-text">Ask a question or add a file.</p>
+                <div>
+                    <h2 class="start-title">What would you like to know?</h2>
+                    <p class="start-text">Ask a question or add a file.</p>
+                </div>
+                <div class="start-animation" id="startAnimationContainer" aria-hidden="true"></div>
             </div>
 
             <div class="message-list" id="messageList"></div>
@@ -120,6 +124,7 @@
 
     <dialog class="dialog" id="confirmEmailDialog" aria-labelledby="confirmEmailTitle">
         <form method="dialog">
+            <div class="email-animation" id="emailAnimationContainer" aria-hidden="true"></div>
             <h2 class="dialog-title" id="confirmEmailTitle">Check your email</h2>
             <p class="dialog-text">We sent you a link to confirm your account. Open it and then log in.</p>
             <div class="dialog-actions">
@@ -172,6 +177,8 @@
     <script src="js/accountDialogs.js"></script>
     <script src="js/fileMenu.js"></script>
     <script src="js/sidebar.js"></script>
+    <script src="libraries/lottie_light.min.js"></script>
+    <script src="js/animations.js"></script>
 </body>
 
 </html>
