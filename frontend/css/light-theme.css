@@ -56,3 +56,22 @@ body {
 .account-button:hover {
   background-color: #c3bfe6;
 }
+
+.add-file-button,
+.file-menu,
+.attached-file {
+  background-color: #c3bfe6;
+}
+
+.add-file-button:hover,
+.file-menu-button:hover {
+  background-color: #aea8dc;
+}
+
+.file-limit {
+  color: #3d3766;
+}
+
+.file-error {
+  color: #9c1238;
+}
