@@ -68,10 +68,21 @@ body {
   background-color: #aea8dc;
 }
 
-.file-limit {
+.file-limit,
+.dialog-hint {
   color: #3d3766;
 }
 
-.file-error {
+.file-error,
+.send-error,
+.account-error {
   color: #9c1238;
+}
+
+.message-document {
+  background-color: #c3bfe6;
+}
+
+.message-document:hover {
+  background-color: #aea8dc;
 }
