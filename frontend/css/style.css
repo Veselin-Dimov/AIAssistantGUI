@@ -241,3 +241,117 @@ button {
   opacity: 0.4;
   cursor: default;
 }
+
+.chat-title {
+  overflow: hidden;
+  font-weight: bold;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.icon-button {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.icon-button:hover {
+  background-color: #443f80;
+}
+
+.chat-list {
+  margin-top: 4px;
+  list-style: none;
+}
+
+.chat-item {
+  display: flex;
+  align-items: center;
+  padding-right: 4px;
+  border-radius: 16px;
+}
+
+.chat-item:hover,
+.open-chat {
+  background-color: #2c2a5c;
+}
+
+.chat-button {
+  flex: 1;
+  overflow: hidden;
+  padding: 8px 12px;
+  text-align: left;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.chat-action {
+  opacity: 0;
+}
+
+.chat-item:hover .chat-action,
+.chat-item:focus-within .chat-action,
+.open-chat .chat-action {
+  opacity: 1;
+}
+
+.dialog {
+  width: 90%;
+  max-width: 400px;
+  margin: auto;
+  padding: 24px;
+  border: none;
+  border-radius: 24px;
+  background-color: #221c4f;
+  color: #efedfa;
+}
+
+.dialog::backdrop {
+  background-color: rgba(10, 6, 24, 0.6);
+}
+
+.dialog-title {
+  font-size: 20px;
+}
+
+.dialog-text {
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+.rename-input {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px 12px;
+  border: 2px solid #8583d6;
+  border-radius: 12px;
+  background: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.dialog-button {
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.dialog-button:hover {
+  background-color: #443f80;
+}
+
+.main-dialog-button,
+.main-dialog-button:hover {
+  background: linear-gradient(135deg, #b79cff, #6fb1ff);
+  color: #17103a;
+}
