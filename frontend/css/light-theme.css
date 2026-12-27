@@ -1,5 +1,6 @@
 body {
   color-scheme: light;
+  scrollbar-color: #5a4fb8 transparent;
   background: linear-gradient(135deg, #d3bdf0 20%, #a9cdf3 90%);
   color: #1f1a3d;
 }
@@ -16,7 +17,8 @@ body {
   background-color: #dcdcf3;
 }
 
-.question-form:focus-within {
+:focus-visible,
+.question-form:has(.question-input:focus) {
   outline-color: #5a4fb8;
 }
 
@@ -85,4 +87,22 @@ body {
 
 .message-document:hover {
   background-color: #aea8dc;
+}
+
+.send-button:disabled {
+  background: #c3bfe6;
+  color: #5f5996;
+}
+
+.file-menu {
+  box-shadow: 0 8px 24px rgba(31, 26, 61, 0.2);
+}
+
+.delete-button {
+  background-color: #9c1238;
+  color: #ffffff;
+}
+
+.delete-button:hover {
+  background-color: #b81c48;
 }
