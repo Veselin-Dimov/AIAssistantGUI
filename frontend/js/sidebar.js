@@ -11,7 +11,7 @@ function closeSidebar() {
 }
 
 function closeSidebarWithOutsideClick(event) {
-    if (!sidebar.contains(event.target) && event.target !== openSidebarButton) {
+    if (!sidebar.contains(event.target) && !openSidebarButton.contains(event.target)) {
         closeSidebar();
     }
 }
