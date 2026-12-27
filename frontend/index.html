@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sheldon AI</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/small-screen.css">
-    <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/light-theme.css" media="(prefers-color-scheme: light)">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/small-screen.css">
 </head>
 
 <body class="new-chat">
@@ -16,11 +16,15 @@
     <aside class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <h1 class="brand">Sheldon AI</h1>
-            <button type="button" class="icon-button phone-only" id="closeSidebarButton" aria-label="Close chat list">×</button>
+            <button type="button" class="icon-button small-screen-only" id="closeSidebarButton" aria-label="Close chat list">
+                <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M5 5L15 15M15 5L5 15"></path></svg>
+            </button>
         </div>
 
         <button type="button" class="new-chat-button" id="newChatButton">
-            <span class="new-chat-icon" aria-hidden="true">+</span>
+            <span class="new-chat-icon">
+                <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M10 4V16M4 10H16"></path></svg>
+            </span>
             New chat
         </button>
 
@@ -31,31 +35,37 @@
         </nav>
     </aside>
 
-    <div class="chat-area">
+    <main class="chat-area">
         <header class="chat-header">
-            <button type="button" class="icon-button phone-only" id="openSidebarButton" aria-label="Open chat list">☰</button>
+            <button type="button" class="icon-button small-screen-only" id="openSidebarButton" aria-label="Open chat list">
+                <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M3 5H17M3 10H17M3 15H17"></path></svg>
+            </button>
             <p class="chat-title" id="chatTitle"></p>
             <button type="button" class="account-button" id="openLoginButton">Log in</button>
             <button type="button" class="account-button main-button" id="openRegisterButton">Register</button>
             <button type="button" class="account-button" id="logoutButton" hidden>Log out</button>
         </header>
 
-        <main class="chat-content" id="chatContent">
+        <div class="chat-content" id="chatContent">
             <div class="start-panel">
                 <div>
                     <h2 class="start-title">What would you like to know?</h2>
                     <p class="start-text">Ask a question or add a file.</p>
                 </div>
-                <div class="start-animation" id="startAnimationContainer" aria-hidden="true"></div>
+                <div class="start-picture" aria-hidden="true">
+                    <div class="start-animation" id="startAnimationContainer"></div>
+                </div>
             </div>
 
             <div class="message-list" id="messageList"></div>
-        </main>
+        </div>
 
         <form class="question-form" id="questionForm">
             <div class="attached-file" id="attachedFile" hidden>
                 <span class="attached-file-name" id="attachedFileName"></span>
-                <button type="button" class="icon-button" id="removeFileButton" aria-label="Remove file">×</button>
+                <button type="button" class="icon-button" id="removeFileButton" aria-label="Remove file">
+                    <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M5 5L15 15M15 5L5 15"></path></svg>
+                </button>
             </div>
             <p class="file-error" id="fileError" role="alert" hidden></p>
             <p class="send-error" id="sendError" role="alert" hidden>The message was not sent. Check your internet connection and try again.</p>
@@ -63,8 +73,10 @@
             <textarea class="question-input" id="questionInput" rows="1" placeholder="Write a message" aria-label="Your message"></textarea>
 
             <div class="form-actions">
-                <div class="file-picker" id="filePicker">
-                    <button type="button" class="add-file-button" id="addFileButton" aria-label="Add a file" aria-expanded="false" aria-controls="fileMenu">+</button>
+                <div id="filePicker">
+                    <button type="button" class="add-file-button" id="addFileButton" aria-label="Add a file" aria-expanded="false" aria-controls="fileMenu">
+                        <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M10 4V16M4 10H16"></path></svg>
+                    </button>
 
                     <div class="file-menu" id="fileMenu" hidden>
                         <button type="button" class="file-menu-button" id="addMediaButton">
@@ -73,21 +85,25 @@
                         </button>
                         <button type="button" class="file-menu-button" id="addDocumentButton">
                             File
-                            <span class="file-limit">PDF, or audio up to 2 minutes</span>
+                            <span class="file-limit">PDF, audio up to 2 minutes</span>
                         </button>
                     </div>
                 </div>
 
-                <button type="submit" class="send-button" id="sendButton" aria-label="Send" disabled>↑</button>
+                <button type="submit" class="send-button" id="sendButton" aria-label="Send" disabled>
+                    <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M10 16V4M5 9L10 4L15 9"></path></svg>
+                </button>
             </div>
         </form>
-    </div>
+    </main>
 
     <dialog class="dialog" id="loginDialog" aria-labelledby="loginTitle">
         <form id="loginForm">
             <div class="dialog-header">
                 <h2 class="dialog-title" id="loginTitle">Log in</h2>
-                <button type="button" class="icon-button" id="closeLoginButton" aria-label="Close">×</button>
+                <button type="button" class="icon-button" id="closeLoginButton" aria-label="Close">
+                    <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M5 5L15 15M15 5L5 15"></path></svg>
+                </button>
             </div>
             <label class="dialog-label" for="loginEmail">Email</label>
             <input type="email" class="dialog-input" id="loginEmail" name="email" autocomplete="email" required autofocus>
@@ -106,7 +122,9 @@
         <form id="registerForm">
             <div class="dialog-header">
                 <h2 class="dialog-title" id="registerTitle">Register</h2>
-                <button type="button" class="icon-button" id="closeRegisterButton" aria-label="Close">×</button>
+                <button type="button" class="icon-button" id="closeRegisterButton" aria-label="Close">
+                    <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M5 5L15 15M15 5L5 15"></path></svg>
+                </button>
             </div>
             <label class="dialog-label" for="registerEmail">Email</label>
             <input type="email" class="dialog-input" id="registerEmail" name="email" autocomplete="email" required autofocus>
@@ -146,11 +164,11 @@
 
     <dialog class="dialog" id="deleteDialog" aria-labelledby="deleteTitle">
         <form method="dialog" id="deleteForm">
-            <h2 class="dialog-title" id="deleteTitle">Delete this chat?</h2>
-            <p class="dialog-text" id="deletedChatTitle"></p>
+            <h2 class="dialog-title" id="deleteTitle">Delete chat?</h2>
+            <p class="dialog-text"><strong id="deletedChatTitle"></strong> will be deleted with all its messages.</p>
             <div class="dialog-actions">
                 <button type="button" class="dialog-button" id="cancelDeleteButton">Cancel</button>
-                <button type="submit" class="dialog-button main-button">Delete</button>
+                <button type="submit" class="dialog-button delete-button">Delete</button>
             </div>
         </form>
     </dialog>
@@ -158,8 +176,12 @@
     <template id="chatTemplate">
         <li class="chat-item">
             <button type="button" class="chat-button"></button>
-            <button type="button" class="icon-button chat-action" aria-label="Rename chat">✎</button>
-            <button type="button" class="icon-button chat-action" aria-label="Delete chat">×</button>
+            <button type="button" class="icon-button chat-action" aria-label="Rename chat">
+                <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M4 16L5 12L13 4L16 7L8 15Z"></path></svg>
+            </button>
+            <button type="button" class="icon-button chat-action" aria-label="Delete chat">
+                <svg class="icon" width="20" height="20" aria-hidden="true"><path d="M5 5L15 15M15 5L5 15"></path></svg>
+            </button>
         </li>
     </template>
 
