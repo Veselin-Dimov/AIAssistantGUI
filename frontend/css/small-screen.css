@@ -70,6 +70,15 @@
   .file-menu {
     max-width: 100%;
   }
+
+  .account-panel {
+    padding: 32px 24px;
+  }
+
+  .account-title {
+    margin-bottom: 20px;
+    font-size: 26px;
+  }
 }
 
 @media (max-height: 560px) {
@@ -118,6 +127,15 @@
   .file-error,
   .send-error {
     margin-bottom: 4px;
+  }
+
+  .account-panel {
+    padding: 16px 24px;
+  }
+
+  .account-title {
+    margin: 4px 0 8px;
+    font-size: 26px;
   }
 }
 
