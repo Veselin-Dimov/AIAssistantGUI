@@ -1,6 +1,9 @@
-body {
+html {
   color-scheme: light;
   scrollbar-color: #5a4fb8 transparent;
+}
+
+body {
   background: linear-gradient(135deg, #d3bdf0 20%, #a9cdf3 90%);
   color: #1f1a3d;
 }
@@ -50,8 +53,17 @@ body {
   color: #1f1a3d;
 }
 
-.dialog-input {
-  border-color: #5a4fb8;
+.account-panel {
+  border-color: rgba(255, 255, 255, 0.6);
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.form-input {
+  border-color: #8f86cf;
+}
+
+.form-input[aria-invalid="true"] {
+  border-color: #9c1238;
 }
 
 .dialog-button:hover,
@@ -71,12 +83,13 @@ body {
 }
 
 .file-limit,
-.dialog-hint {
+.form-hint {
   color: #3d3766;
 }
 
 .file-error,
 .send-error,
+.form-error,
 .account-error {
   color: #9c1238;
 }
