@@ -86,7 +86,7 @@
                 <button type="button" class="icon-button" id="closeLoginButton" aria-label="Close">×</button>
             </div>
             <label class="dialog-label" for="loginEmail">Email</label>
-            <input type="email" class="dialog-input" id="loginEmail" name="email" autocomplete="email" minlength="6" required autofocus>
+            <input type="email" class="dialog-input" id="loginEmail" name="email" autocomplete="email" required autofocus>
             <label class="dialog-label" for="loginPassword">Password</label>
             <input type="password" class="dialog-input" id="loginPassword" name="password" autocomplete="current-password" required>
             <p class="account-error" id="loginError" role="alert" hidden></p>
@@ -105,16 +105,26 @@
                 <button type="button" class="icon-button" id="closeRegisterButton" aria-label="Close">×</button>
             </div>
             <label class="dialog-label" for="registerEmail">Email</label>
-            <input type="email" class="dialog-input" id="registerEmail" name="email" autocomplete="email" minlength="6" required autofocus>
+            <input type="email" class="dialog-input" id="registerEmail" name="email" autocomplete="email" required autofocus>
             <label class="dialog-label" for="registerPassword">Password</label>
-            <input type="password" class="dialog-input" id="registerPassword" name="password" autocomplete="new-password" minlength="8" aria-describedby="passwordHint" required>
-            <p class="dialog-hint" id="passwordHint">At least 8 characters</p>
+            <input type="password" class="dialog-input" id="registerPassword" name="password" autocomplete="new-password" minlength="6" aria-describedby="passwordHint" required>
+            <p class="dialog-hint" id="passwordHint">At least 6 characters</p>
             <p class="account-error" id="registerError" role="alert" hidden></p>
             <button type="button" class="account-submit-button main-button" id="registerButton">Register</button>
             <p class="dialog-switch">
                 Already have an account?
                 <button type="button" class="switch-button" id="switchToLoginButton">Log in</button>
             </p>
+        </form>
+    </dialog>
+
+    <dialog class="dialog" id="confirmEmailDialog" aria-labelledby="confirmEmailTitle">
+        <form method="dialog">
+            <h2 class="dialog-title" id="confirmEmailTitle">Check your email</h2>
+            <p class="dialog-text">We sent you a link to confirm your account. Open it and then log in.</p>
+            <div class="dialog-actions">
+                <button type="submit" class="dialog-button main-button">OK</button>
+            </div>
         </form>
     </dialog>
 
