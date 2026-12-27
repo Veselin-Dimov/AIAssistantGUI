@@ -86,7 +86,7 @@
                 <button type="button" class="icon-button" id="closeLoginButton" aria-label="Close">×</button>
             </div>
             <label class="dialog-label" for="loginEmail">Email</label>
-            <input type="email" class="dialog-input" id="loginEmail" name="email" autocomplete="email" required autofocus>
+            <input type="email" class="dialog-input" id="loginEmail" name="email" autocomplete="email" minlength="6" required autofocus>
             <label class="dialog-label" for="loginPassword">Password</label>
             <input type="password" class="dialog-input" id="loginPassword" name="password" autocomplete="current-password" required>
             <p class="account-error" id="loginError" role="alert" hidden></p>
@@ -105,7 +105,7 @@
                 <button type="button" class="icon-button" id="closeRegisterButton" aria-label="Close">×</button>
             </div>
             <label class="dialog-label" for="registerEmail">Email</label>
-            <input type="email" class="dialog-input" id="registerEmail" name="email" autocomplete="email" required autofocus>
+            <input type="email" class="dialog-input" id="registerEmail" name="email" autocomplete="email" minlength="6" required autofocus>
             <label class="dialog-label" for="registerPassword">Password</label>
             <input type="password" class="dialog-input" id="registerPassword" name="password" autocomplete="new-password" minlength="8" aria-describedby="passwordHint" required>
             <p class="dialog-hint" id="passwordHint">At least 8 characters</p>
@@ -121,7 +121,7 @@
     <dialog class="dialog" id="renameDialog" aria-labelledby="renameTitle">
         <form method="dialog" id="renameForm">
             <h2 class="dialog-title" id="renameTitle">Rename chat</h2>
-            <input type="text" class="dialog-input" id="renameInput" maxlength="60" aria-label="Chat name">
+            <input type="text" class="dialog-input" id="renameInput" aria-label="Chat name" required>
             <div class="dialog-actions">
                 <button type="button" class="dialog-button" id="cancelRenameButton">Cancel</button>
                 <button type="submit" class="dialog-button main-button">Save</button>
