@@ -33,3 +33,25 @@ body {
 .message-time {
   color: #3d3766;
 }
+
+.icon-button:hover {
+  background-color: #a08cce;
+}
+
+.chat-item:hover,
+.open-chat {
+  background-color: #ae9cd6;
+}
+
+.dialog {
+  background-color: #dcdcf3;
+  color: #1f1a3d;
+}
+
+.rename-input {
+  border-color: #5a4fb8;
+}
+
+.dialog-button:hover {
+  background-color: #c3bfe6;
+}
