@@ -6,14 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AI Assistant</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/teal-light.css">
-    <link rel="stylesheet" href="css/black-white-dark.css">
-    <link rel="stylesheet" href="css/black-white-light.css">
-    <link rel="stylesheet" href="css/purple-blue-dark.css">
-    <link rel="stylesheet" href="css/purple-blue-light.css">
+    <link rel="stylesheet" href="css/light-theme.css" media="(prefers-color-scheme: light)">
 </head>
 
 <body class="new-chat">
+
     <aside class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <h1 class="brand">AI Assistant</h1>
@@ -30,14 +27,6 @@
             <p class="chat-list-empty" id="chatListEmpty">Your chats will appear here.</p>
             <ul class="chat-list" id="chatList"></ul>
         </nav>
-
-        <div class="color-options">
-            <button type="button" class="color-button teal-button" value="teal" aria-label="Teal colors"></button>
-            <button type="button" class="color-button black-white-button" value="black-white" aria-label="Black and white colors"></button>
-            <button type="button" class="color-button purple-blue-button" value="purple-blue" aria-label="Purple and blue colors"></button>
-        </div>
-
-        <button type="button" class="theme-switch" id="themeSwitch">Light theme</button>
     </aside>
 
     <div class="chat-area">
@@ -64,8 +53,6 @@
         </form>
     </div>
 
-    <script src="js/theme.js"></script>
-    <script src="js/colors.js"></script>
 </body>
 
 </html>

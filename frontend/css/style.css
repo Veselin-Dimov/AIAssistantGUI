@@ -8,8 +8,9 @@ body {
   display: flex;
   height: 100vh;
   padding: 12px;
-  background-color: #0e2529;
-  color: #e9f0ec;
+  color-scheme: dark;
+  background: linear-gradient(135deg, #4b1d7d 20%, #0c3d7e 90%);
+  color: #efedfa;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-size: 17px;
   line-height: 1.5;
@@ -35,7 +36,7 @@ button {
   width: 288px;
   padding: 12px;
   border-radius: 28px;
-  background-color: #091b1f;
+  background-color: #160c2e;
 }
 
 .sidebar-header {
@@ -49,16 +50,14 @@ button {
   font-size: 22px;
 }
 
-.new-chat-button,
-.theme-switch {
+.new-chat-button {
   padding: 10px 12px;
   border-radius: 16px;
   text-align: left;
 }
 
-.new-chat-button:hover,
-.theme-switch:hover {
-  background-color: #17353a;
+.new-chat-button:hover {
+  background-color: #2c2a5c;
 }
 
 .new-chat-icon {
@@ -67,8 +66,8 @@ button {
   height: 28px;
   margin-right: 8px;
   border-radius: 50%;
-  background-color: #ffb08a;
-  color: #2b1509;
+  background: linear-gradient(135deg, #b79cff, #6fb1ff);
+  color: #17103a;
   font-size: 20px;
   line-height: 26px;
   text-align: center;
@@ -87,38 +86,7 @@ button {
 }
 
 .chat-list-empty {
-  color: #9db4b3;
-}
-
-.color-options {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 12px;
-}
-
-.color-button {
-  width: 28px;
-  height: 28px;
-  border: 2px solid #8a8a8a;
-  border-radius: 50%;
-}
-
-.selected-color {
-  outline: 2px solid;
-  outline-offset: 3px;
-}
-
-.teal-button {
-  background: #17535c;
-}
-
-.black-white-button {
-  background: linear-gradient(90deg, #000000 50%, #ffffff 50%);
-}
-
-.purple-blue-button {
-  background: linear-gradient(135deg, #8a5cf6, #3b82f6);
+  color: #cbc8ea;
 }
 
 .chat-area {
@@ -154,17 +122,17 @@ button {
 
 .start-text {
   margin-top: 12px;
-  color: #9db4b3;
+  color: #cbc8ea;
 }
 
 .question-form {
   padding: 16px 12px 12px 20px;
   border-radius: 28px;
-  background-color: #17353a;
+  background-color: #221c4f;
 }
 
 .question-form:focus-within {
-  outline: 2px solid #4f8087;
+  outline: 2px solid #8583d6;
 }
 
 .question-input {
@@ -181,7 +149,7 @@ button {
 }
 
 .question-input::placeholder {
-  color: #9db4b3;
+  color: #cbc8ea;
 }
 
 .form-actions {
@@ -195,13 +163,13 @@ button {
   height: 44px;
   margin-left: auto;
   border-radius: 22px;
-  background-color: #ffb08a;
-  color: #2b1509;
+  background: linear-gradient(135deg, #b79cff, #6fb1ff);
+  color: #17103a;
   font-size: 24px;
 }
 
 .send-button:hover {
-  background-color: #ffc7ab;
+  background: linear-gradient(135deg, #cbb7ff, #95c6ff);
 }
 
 .start-panel {
