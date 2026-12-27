@@ -106,6 +106,7 @@ button {
 
 .chat-content {
   flex: 1;
+  margin-bottom: 12px;
   overflow-y: auto;
 }
 
@@ -229,6 +230,19 @@ button {
   max-height: 320px;
   margin-bottom: 8px;
   border-radius: 12px;
+}
+
+.message-document {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background-color: #38336f;
+  color: inherit;
+}
+
+.message-document:hover {
+  background-color: #443f80;
 }
 
 .message-time {
@@ -470,7 +484,19 @@ button {
   text-overflow: ellipsis;
 }
 
-.file-error {
+.file-error,
+.send-error {
   margin-bottom: 12px;
   color: #ffb3c1;
+}
+
+.account-error {
+  margin-top: 16px;
+  color: #ffb3c1;
+}
+
+.dialog-hint {
+  margin-top: 4px;
+  color: #cbc8ea;
+  font-size: 14px;
 }
