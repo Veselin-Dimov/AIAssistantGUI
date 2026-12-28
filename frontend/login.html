@@ -8,13 +8,18 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/account-page.css">
     <link rel="stylesheet" href="css/light-theme.css" media="(prefers-color-scheme: light)">
+    <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/small-screen.css">
 </head>
 
 <body class="account-page">
 
     <main class="account-panel">
-        <form id="accountForm" method="post" novalidate>
+        <div class="account-picture" aria-hidden="true">
+            <div class="robot-animation" id="robotAnimationContainer"></div>
+        </div>
+
+        <form class="account-form" id="accountForm" method="post" novalidate>
             <p class="brand">Sheldon AI</p>
             <h1 class="account-title">Welcome back</h1>
 
@@ -32,6 +37,9 @@
         </form>
     </main>
 
+    <script src="libraries/lottie_light.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/robotAnimation.js"></script>
     <script src="js/api.js"></script>
     <script src="js/login.js"></script>
     <script src="js/accountForm.js"></script>
