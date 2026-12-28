@@ -71,7 +71,12 @@
     max-width: 100%;
   }
 
+  .account-picture {
+    display: none;
+  }
+
   .account-panel {
+    max-width: 440px;
     padding: 32px 24px;
   }
 
@@ -129,7 +134,12 @@
     margin-bottom: 4px;
   }
 
+  .account-picture {
+    display: none;
+  }
+
   .account-panel {
+    max-width: 440px;
     padding: 16px 24px;
   }
 
