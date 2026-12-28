@@ -54,12 +54,22 @@
   color: #ffc4cf;
 }
 
+.account-error {
+  margin-bottom: 16px;
+  text-wrap: balance;
+}
+
 .account-submit-button {
   width: 100%;
   margin-top: 8px;
   padding: 12px;
   border-radius: 28px;
   font-weight: bold;
+}
+
+.account-submit-button:disabled {
+  opacity: 0.6;
+  cursor: default;
 }
 
 .confirm-dialog {
