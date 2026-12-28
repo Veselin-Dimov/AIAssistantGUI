@@ -3,6 +3,8 @@ const emailInput = document.getElementById("emailInput");
 const emailError = document.getElementById("emailError");
 const passwordInput = document.getElementById("passwordInput");
 const passwordError = document.getElementById("passwordError");
+const accountError = document.getElementById("accountError");
+const accountSubmitButton = document.getElementById("accountSubmitButton");
 
 function getEmailError() {
     if (emailInput.value === "") {
@@ -33,8 +35,12 @@ function showInputError(input, errorText, message) {
     input.setAttribute("aria-invalid", message !== "");
 }
 
-function checkAccountForm(event) {
-    event.preventDefault();
+function showAccountError(message) {
+    accountError.textContent = message;
+    accountError.hidden = false;
+}
+
+function isAccountFormValid() {
     showInputError(emailInput, emailError, getEmailError());
     showInputError(passwordInput, passwordError, getPasswordError());
 
@@ -42,9 +48,32 @@ function checkAccountForm(event) {
 
     if (firstWrongInput) {
         firstWrongInput.focus();
+        return false;
     }
+
+    return true;
 }
 
-accountForm.addEventListener("submit", checkAccountForm);
+async function submitAccountForm(event) {
+    event.preventDefault();
+    accountError.hidden = true;
+
+    if (!isAccountFormValid()) {
+        return;
+    }
+
+    accountSubmitButton.disabled = true;
+
+    try {
+        await sendAccount({ email: emailInput.value, password: passwordInput.value });
+    } catch (error) {
+        console.error(error);
+        showAccountError("Something went wrong. Check your connection and try again.");
+    }
+
+    accountSubmitButton.disabled = false;
+}
+
+accountForm.addEventListener("submit", submitAccountForm);
 emailInput.addEventListener("input", () => showInputError(emailInput, emailError, ""));
 passwordInput.addEventListener("input", () => showInputError(passwordInput, passwordError, ""));
