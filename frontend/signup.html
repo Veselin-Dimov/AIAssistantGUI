@@ -15,7 +15,11 @@
 <body class="account-page">
 
     <main class="account-panel">
-        <form id="accountForm" method="post" novalidate>
+        <div class="account-picture" aria-hidden="true">
+            <div class="robot-animation" id="robotAnimationContainer"></div>
+        </div>
+
+        <form class="account-form" id="accountForm" method="post" novalidate>
             <p class="brand">Sheldon AI</p>
             <h1 class="account-title">Create account</h1>
 
@@ -47,6 +51,7 @@
 
     <script src="libraries/lottie_light.min.js"></script>
     <script src="js/animations.js"></script>
+    <script src="js/robotAnimation.js"></script>
     <script src="js/confirmEmail.js"></script>
     <script src="js/api.js"></script>
     <script src="js/signup.js"></script>
