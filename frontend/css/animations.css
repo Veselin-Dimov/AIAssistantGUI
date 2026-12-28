@@ -16,8 +16,13 @@
   margin-bottom: 16px;
 }
 
+.robot-animation {
+  aspect-ratio: 10 / 9;
+}
+
 .start-animation svg,
-.email-animation svg {
+.email-animation svg,
+.robot-animation svg {
   display: block;
 }
 
